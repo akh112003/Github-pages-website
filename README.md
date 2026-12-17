@@ -3,7 +3,7 @@
 ## Project Overview
 This project demonstrates how to create a static website using HTML and CSS and host it publicly using GitHub Pages.
 
-This is my 6th DevOps Internship Task.
+This is my 5th DevOps Internship Task.
 
 ## Objective
 - Create a static website using HTML and CSS.
